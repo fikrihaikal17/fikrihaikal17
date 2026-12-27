@@ -19,6 +19,7 @@ I am **Muhammad Fikri Haikal**, an undergraduate **Informatics** student at **Un
 
 - **Google Skills Arcade Facilitator 2026** (Google Cloud & Dicoding Indonesia)
 - **Full-Stack Web Developer — Distinction Graduate**, Coding Camp 2026 powered by DBS Foundation
+- **Co-Creator of 2 Registered Computer Program Copyrights (HKI / DJKI):** *Calakan* & *E-TAMU*
 - Focused on **full-stack web & mobile development** (Laravel, React, Next.js, Node.js, Astro, Flutter), **cloud computing** (GCP & AWS), **IoT prototyping** (Arduino), and **AI/ML exploration**
 - Check out my portfolio at **[portfolio.kall.my.id](https://portfolio.kall.my.id/)**
 
@@ -26,8 +27,8 @@ I am **Muhammad Fikri Haikal**, an undergraduate **Informatics** student at **Un
 
 ## Featured Projects
 
-- **[Calakan — Digital Ramadan Journal PWA](https://github.com/fikrihaikal17/calakan-apps-2026)** ([Live](https://calakan.smkn1ciamis.id/)) — Project Lead & Full-Stack Developer for SMKN 1 Ciamis's Islamic Progressive Web App (Laravel).
-- **[E-TAMU — Cadisdik Wilayah XIII](https://github.com/fikrihaikal17/buku-tamu-kcd-ciamis)** — Guest book and employee leave management system registered for Copyright (HKI/DJKI) (Laravel, Filament 3, MySQL).
+- **[Calakan — Digital Ramadan Journal PWA](https://github.com/fikrihaikal17/calakan-apps-2026)** ([Live](https://calakan.smkn1ciamis.id/)) — Project Lead & Full-Stack Developer for SMKN 1 Ciamis's Islamic Progressive Web App (Laravel). **Registered Copyright (HKI/DJKI):** `EC002026157156` (No. Pencatatan `001448869`).
+- **[E-TAMU — Cadisdik Wilayah XIII](https://github.com/fikrihaikal17/buku-tamu-kcd-ciamis)** — Guest book and employee leave management system (Laravel, Filament 3, MySQL). **Registered Copyright (HKI/DJKI):** `EC002026157263` (No. Pencatatan `001449497`).
 - **[AlphaWise](https://github.com/fikrihaikal17/alphawise-fe)** ([Backend API](https://github.com/fikrihaikal17/alphawise-be)) — Indonesian stock monitoring and AI-insight FinTech capstone project (Next.js, TypeScript).
 - **[Niskala — Book Publishing Platform](https://github.com/fikrihaikal17/niskala.id)** ([Publisher Panel](https://github.com/fikrihaikal17/penerbit.niskala.id)) — Digital book catalog and publishing platform built with Laravel 12, Livewire, and Filament 3.
 - **[KWS — Family Tree Management System](https://github.com/fikrihaikal17/kws-sakata)** — Multi-generational genealogy and photo gallery web app for Kumpulan Wargi Sukapura (PHP/Laravel).
@@ -228,6 +229,7 @@ I am **Muhammad Fikri Haikal**, an undergraduate **Informatics** student at **Un
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=astro&logoColor=white)](https://portfolio.kall.my.id/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fikriihaikal)
+[![Dicoding](https://img.shields.io/badge/Dicoding-2D3E50?style=for-the-badge&logo=google-scholar&logoColor=white)](https://www.dicoding.com/users/fikrihaikal/academies)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/fikrii_haikalll17/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fikrihaikal170308@gmail.com)
 [![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/7zNW98HY)
