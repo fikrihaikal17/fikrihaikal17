@@ -1,20 +1,39 @@
 # Hi there, I'm Muhammad Fikri Haikal! 👋
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Software+Engineering+Student;Web+%26+Mobile+Developer;IoT+%26+Cloud+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&lines=Welcome+to+my+GitHub+Profile!;Muhammad+Fikri+Haikal;Informatics+Student+%40+Unsil;Full-Stack+Web+%26+Mobile+Dev;Cloud,+IoT+%26+AI+Enthusiast" alt="Typing SVG" />
 </div>
 
 <p align="center">
+  <a href="https://portfolio.kall.my.id/"><img src="https://img.shields.io/badge/Portfolio-portfolio.kall.my.id-36BCF7?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
   <img src="https://komarev.com/ghpvc/?username=fikrihaikal17&label=Profile%20Views&color=36BCF7&style=flat-square" alt="Profile Views" />
   <a href="https://github.com/fikrihaikal17?tab=followers"><img src="https://img.shields.io/github/followers/fikrihaikal17?label=Followers&logo=github&style=flat-square&color=36BCF7" alt="GitHub Followers" /></a>
-  <img src="https://img.shields.io/badge/Location-Indonesia-36BCF7?style=flat-square&logo=google-maps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/Location-Ciamis%2C%20Indonesia-36BCF7?style=flat-square&logo=google-maps&logoColor=white" alt="Location" />
 </p>
 
 ---
 
 ## About Me
 
-I am a Software Engineering student passionate about technology, web & mobile development, and IoT & Cloud computing. I enjoy building innovative projects, expanding my technical skill set, and turning complex problems into simple, elegant, and maintainable solutions.
+I am **Muhammad Fikri Haikal**, an undergraduate **Informatics** student at **Universitas Siliwangi** based in **Ciamis, West Java, Indonesia**, with a Software Engineering background from **SMKN 1 Ciamis** and internship experience at **Sakata Innovation Center**.
+
+- **Google Skills Arcade Facilitator 2026** (Google Cloud & Dicoding Indonesia)
+- **Full-Stack Web Developer — Distinction Graduate**, Coding Camp 2026 powered by DBS Foundation
+- Focused on **full-stack web & mobile development** (Laravel, React, Next.js, Node.js, Astro, Flutter), **cloud computing** (GCP & AWS), **IoT prototyping** (Arduino), and **AI/ML exploration**
+- Check out my portfolio at **[portfolio.kall.my.id](https://portfolio.kall.my.id/)**
+
+---
+
+## Featured Projects
+
+- **[Calakan — Digital Ramadan Journal PWA](https://github.com/fikrihaikal17/calakan-apps-2026)** ([Live](https://calakan.smkn1ciamis.id/)) — Project Lead & Full-Stack Developer for SMKN 1 Ciamis's Islamic Progressive Web App (Laravel).
+- **[E-TAMU — Cadisdik Wilayah XIII](https://github.com/fikrihaikal17/buku-tamu-kcd-ciamis)** — Guest book and employee leave management system registered for Copyright (HKI/DJKI) (Laravel, Filament 3, MySQL).
+- **[AlphaWise](https://github.com/fikrihaikal17/alphawise-fe)** ([Backend API](https://github.com/fikrihaikal17/alphawise-be)) — Indonesian stock monitoring and AI-insight FinTech capstone project (Next.js, TypeScript).
+- **[Niskala — Book Publishing Platform](https://github.com/fikrihaikal17/niskala.id)** ([Publisher Panel](https://github.com/fikrihaikal17/penerbit.niskala.id)) — Digital book catalog and publishing platform built with Laravel 12, Livewire, and Filament 3.
+- **[KWS — Family Tree Management System](https://github.com/fikrihaikal17/kws-sakata)** — Multi-generational genealogy and photo gallery web app for Kumpulan Wargi Sukapura (PHP/Laravel).
+- **[Portfolio Website](https://github.com/fikrihaikal17/portfolio_astro)** ([portfolio.kall.my.id](https://portfolio.kall.my.id/)) — Personal portfolio with Superadmin CMS and monitoring panel (Astro, React, Tailwind CSS, TypeScript, MySQL).
+- **[FaceSearch AI](https://github.com/fikrihaikal17/face-search-ai)** — Client-side, offline AI face recognition and photo search web app.
+- **[Arduino Bluetooth Robot Car](https://github.com/fikrihaikal17/arduino_project)** — Bluetooth, voice-command, and ultrasonic obstacle-avoiding robot car prototype (Arduino/C++).
 
 ---
 
@@ -207,10 +226,10 @@ I am a Software Engineering student passionate about technology, web & mobile de
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fikriihaikall)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=astro&logoColor=white)](https://portfolio.kall.my.id/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fikriihaikal)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/fikrii_haikalll17/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fikrihaikal170308@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+6281246995873)
 [![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/7zNW98HY)
 
 </div>
